@@ -1,0 +1,13 @@
+target/
+build/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+.DS_Store
+*.log
